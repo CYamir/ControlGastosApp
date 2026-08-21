@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="4dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:elevation="1dp">
+
+    <!-- Lado Izquierdo: Textos apilados (Nombre y Fecha/Tipo) -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Aquí irá "Agua", "Sueldo", etc. -->
+        <TextView
+            android:id="@+id/tvItemNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Gasto"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+        <!-- Aquí irá "Egreso" o la Fecha -->
+        <TextView
+            android:id="@+id/tvItemTipo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Egreso"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Lado Derecho: El Monto -->
+    <TextView
+        android:id="@+id/tvItemMonto"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:text="$ 14,000"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
